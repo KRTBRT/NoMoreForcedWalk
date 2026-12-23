@@ -1,0 +1,28 @@
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,1,0,0
+ PRODUCTVERSION 1,1,0,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_DLL
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "KRT BRT"
+            VALUE "FileDescription", "NoMoreForcedWalk: run and sprint everywhere (VISE plugin)"
+            VALUE "FileVersion", "1.1.0"
+            VALUE "InternalName", "NoMoreForcedWalk"
+            VALUE "LegalCopyright", "Copyright (c) 2026 KRT BRT. MIT licence."
+            VALUE "OriginalFilename", "NoMoreForcedWalk.asi"
+            VALUE "ProductName", "NoMoreForcedWalk"
+            VALUE "ProductVersion", "1.1.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 0x04B0
+    END
+END
